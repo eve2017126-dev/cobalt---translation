@@ -1,0 +1,3 @@
+{
+    "status.default": "处理队列", "status.completed": "处理队列。所有任务均已完成。", "status.ongoing": "处理队列。任务正在进行。"
+}

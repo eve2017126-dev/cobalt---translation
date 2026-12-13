@@ -1,0 +1,12 @@
+{
+    "no_final_file": "没有生成最终文件", "worker_didnt_start": "无法启动处理进程",
+    "generic_error": "处理进程崩溃，请查看控制台了解详情。",
+    "fetch.crashed": "下载进程崩溃，请查看控制台了解详情。", "fetch.bad_response": "无法访问文件中转服务",
+    "fetch.no_file_reader": "无法将文件写入缓存", "fetch.empty_tunnel": "文件中转内容为空，请几分钟后重试",
+    "fetch.corrupted_file": "文件未能完整下载，请重试", "fetch.network_error": "下载因网络问题中断",
+    "ffmpeg.probe_failed": "无法读取此文件，文件可能不受支持或已损坏",
+    "ffmpeg.out_of_memory": "可用内存不足，无法继续", "ffmpeg.no_input_format": "不支持此文件格式",
+    "ffmpeg.no_input_type": "不支持此文件类型", "ffmpeg.crashed": "FFmpeg 处理进程崩溃，请查看控制台了解详情。",
+    "ffmpeg.no_render": "FFmpeg 没有生成内容，发生了未知问题。", "ffmpeg.no_args": "FFmpeg 处理进程未收到所需参数。",
+    "ffmpeg.no_audio_channel": "此视频没有音轨，无需处理。"
+}

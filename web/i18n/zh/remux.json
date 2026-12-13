@@ -1,0 +1,8 @@
+{
+    "bullet.purpose.title": "封装转换有什么用？",
+    "bullet.purpose.description": "封装转换可以修复媒体容器的问题，例如缺少时间信息，并提升与旧版软件（如 Vegas Pro 和 Windows Media Player）的兼容性。",
+    "bullet.explainer.title": "它是如何工作的？",
+    "bullet.explainer.description": "封装转换会将现有编码数据复制到新的媒体容器中，不会重新编码，因此不会损失画质或音质。",
+    "bullet.privacy.title": "本机处理",
+    "bullet.privacy.description": "cobalt 会在你的设备上本地转换文件。文件不会离开设备，处理通常很快完成。"
+}

@@ -1,0 +1,6 @@
+{
+    "title": "处理队列", "stub": "这里还没有任务。\n试试下载点什么吧！",
+    "state.waiting": "排队中", "state.retrying": "重试中", "state.starting": "正在启动",
+    "state.starting.fetch": "正在开始下载", "state.starting.remux": "正在开始封装转换", "state.starting.encode": "正在开始转码",
+    "state.running.remux": "正在封装转换", "state.running.fetch": "正在下载", "state.running.encode": "正在转码"
+}

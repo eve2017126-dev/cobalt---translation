@@ -1,0 +1,4 @@
+{
+    "title": "拖入或选择文件", "title.multiple": "拖入或选择多个文件", "title.drop": "将文件放在这里！",
+    "title.drop.multiple": "将文件放在这里！", "accept": "支持的格式：{{ formats }}。"
+}

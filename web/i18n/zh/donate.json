@@ -1,0 +1,14 @@
+{
+    "banner.title": "支持安全、\n开放的互联网", "banner.subtitle": "向 imput 捐赠，或把 cobalt\n分享给朋友",
+    "body.motivation": "cobalt 帮助创作者、教育工作者、视频制作者等人专注于自己热爱的事。这是一项用心打造、并非以盈利为目的的服务。",
+    "body.no_bullshit": "我们相信互联网不必令人担忧，因此 cobalt 永远不会投放广告或其他恶意内容。这是我们始终坚持的承诺。我们注重隐私、无障碍体验和易用性，希望每个人都能使用 cobalt。",
+    "body.keep_going": "如果 cobalt 对你有帮助，欢迎支持我们的工作！你可以捐赠，也可以把 cobalt 分享给朋友。每一笔捐赠都弥足珍贵，能帮助我们继续维护 cobalt 和其他项目。",
+    "card.once": "单次捐赠", "card.recurring": "定期捐赠", "card.custom": "自定义金额（至少 $2）",
+    "card.processor": "通过 {{value}} 捐赠", "card.option.5": "一杯咖啡", "card.option.10": "一份大号披萨",
+    "card.option.15": "一顿午餐", "card.option.30": "两人午餐", "card.option.50": "10 公斤猫粮",
+    "card.option.100": "一年的域名费用", "card.option.200": "空气炸锅", "card.option.500": "高档办公椅",
+    "card.option.1599": "基础款 MacBook Pro", "card.option.4900": "一万个苹果", "card.option.7398": "满配 MacBook Pro",
+    "card.option.8629": "一小块土地", "card.option.9433": "豪华按摩浴缸", "card.custom.submit": "捐赠自定义金额",
+    "share.title": "把 cobalt 分享给朋友", "alternative.title": "其他捐赠方式",
+    "alt.copy": "{{ value }}。加密货币钱包地址。点按以复制。", "alt.open": "{{ value }}。点按以打开。"
+}
